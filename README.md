@@ -1,0 +1,1 @@
+# ecoli-rel606-assembly
