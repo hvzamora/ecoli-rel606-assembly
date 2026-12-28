@@ -1,18 +1,17 @@
 name: bioinfo-assembly
 channels:
-  - bioconda
   - conda-forge
+  - bioconda
 dependencies:
-  - bandage=0.9.0
-  - busco=6.1.0
-  - fastp=1.4.0
-  - fastqc=0.13.0
-  - minimap2=2.31
+  - sra-tools=3.4.1
   - ncbi-datasets-cli=18.44
-  - quast=5.3.0
-  - samtools=1.25
+  - fastqc=0.13.0
+  - fastp=1.4.0
   - seqkit=2.14.0
   - spades=4.3.0
-  - sra-tools=3.4.1
-
-prefix: "/home/hvzamesc/micromamba/envs/bioinfo-assembly"
+  - quast=5.3.0
+  - busco=6.1.0
+  - bandage=0.9.0
+  - minimap2=2.31
+  - samtools=1.25
+  - unzip=6.0
